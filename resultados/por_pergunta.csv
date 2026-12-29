@@ -1,0 +1,49 @@
+pergunta,categoria,metodo,k,esperados,retornados,relevancia,pontos_ou_distancias,recall,pos_primeiro,latencia_ms
+D1,direta,lexical,3,controlflow-005 controlflow-006,datastructures-015 classes-044 controlflow-005,N N S,3 2 2,0.5,3,18.79
+D1,direta,lexical,5,controlflow-005 controlflow-006,datastructures-015 classes-044 controlflow-005 controlflow-006 controlflow-007,N N S S N,3 2 2 2 2,1.0,3,18.89
+D1,direta,vetorial,3,controlflow-005 controlflow-006,controlflow-007 controlflow-005 controlflow-006,N S S,0.0905 0.1075 0.1112,1.0,2,5.51
+D1,direta,vetorial,5,controlflow-005 controlflow-006,controlflow-007 controlflow-005 controlflow-006 controlflow-045 controlflow-042,N S S N N,0.0905 0.1075 0.1112 0.1167 0.1379,1.0,2,5.17
+D2,direta,lexical,3,errors-017 errors-018 errors-019 errors-020,errors-005 errors-017 errors-018,N S S,4 4 4,0.5,2,19.31
+D2,direta,lexical,5,errors-017 errors-018 errors-019 errors-020,errors-005 errors-017 errors-018 controlflow-011 errors-006,N S S N N,4 4 4 3 3,0.5,2,19.29
+D2,direta,vetorial,3,errors-017 errors-018 errors-019 errors-020,errors-018 errors-017 errors-019,S S S,0.0865 0.0873 0.1035,0.75,1,5.91
+D2,direta,vetorial,5,errors-017 errors-018 errors-019 errors-020,errors-018 errors-017 errors-019 errors-005 errors-020,S S S N S,0.0865 0.0873 0.1035 0.1046 0.1057,1.0,1,5.49
+D3,direta,lexical,3,datastructures-009 datastructures-010,datastructures-013 classes-047 controlflow-005,N N N,3 2 2,0.0,0,19.39
+D3,direta,lexical,5,datastructures-009 datastructures-010,datastructures-013 classes-047 controlflow-005 controlflow-024 controlflow-045,N N N N N,3 2 2 2 2,0.0,0,19.42
+D3,direta,vetorial,3,datastructures-009 datastructures-010,datastructures-009 datastructures-013 datastructures-014,S N N,0.1200 0.1299 0.1316,0.5,1,6.63
+D3,direta,vetorial,5,datastructures-009 datastructures-010,datastructures-009 datastructures-013 datastructures-014 datastructures-010 datastructures-024,S N N S N,0.1200 0.1299 0.1316 0.1321 0.1327,1.0,1,6.37
+D4,direta,lexical,3,classes-009 classes-012 controlflow-021,classes-009 classes-010 classes-011,S N N,2 2 2,0.333,1,17.62
+D4,direta,lexical,5,classes-009 classes-012 controlflow-021,classes-009 classes-010 classes-011 classes-013 controlflow-021,S N N N S,2 2 2 2 2,0.667,1,17.92
+D4,direta,vetorial,3,classes-009 classes-012 controlflow-021,classes-011 controlflow-021 classes-013,N S N,0.1394 0.1476 0.1550,0.333,2,5.79
+D4,direta,vetorial,5,classes-009 classes-012 controlflow-021,classes-011 controlflow-021 classes-013 classes-012 datastructures-016,N S N S N,0.1394 0.1476 0.1550 0.1645 0.1664,0.667,2,4.81
+P1,paráfrase,lexical,3,errors-005 errors-006,errors-006 classes-004 classes-007,S N N,2 1 1,0.5,1,17.64
+P1,paráfrase,lexical,5,errors-005 errors-006,errors-006 classes-004 classes-007 classes-008 classes-009,S N N N N,2 1 1 1 1,0.5,1,19.3
+P1,paráfrase,vetorial,3,errors-005 errors-006,errors-025 modules-021 errors-011,N N N,0.1446 0.1447 0.1467,0.0,0,5.92
+P1,paráfrase,vetorial,5,errors-005 errors-006,errors-025 modules-021 errors-011 modules-001 errors-010,N N N N N,0.1446 0.1447 0.1467 0.1486 0.1498,0.0,0,5.61
+P2,paráfrase,lexical,3,inputoutput-018 errors-021,modules-004 controlflow-054 errors-021,N N S,3 2 2,0.5,3,19.75
+P2,paráfrase,lexical,5,inputoutput-018 errors-021,modules-004 controlflow-054 errors-021 inputoutput-002 inputoutput-016,N N S N N,3 2 2 2 2,0.5,3,19.73
+P2,paráfrase,vetorial,3,inputoutput-018 errors-021,inputoutput-017 inputoutput-016 inputoutput-019,N N N,0.1429 0.1461 0.1470,0.0,0,6.52
+P2,paráfrase,vetorial,5,inputoutput-018 errors-021,inputoutput-017 inputoutput-016 inputoutput-019 errors-021 inputoutput-018,N N N S S,0.1429 0.1461 0.1470 0.1547 0.1573,1.0,4,6.02
+P3,paráfrase,lexical,3,datastructures-018 datastructures-019,controlflow-028 datastructures-011 datastructures-012,N N N,3 3 3,0.0,0,20.12
+P3,paráfrase,lexical,5,datastructures-018 datastructures-019,controlflow-028 datastructures-011 datastructures-012 datastructures-020 controlflow-018,N N N N N,3 3 3 3 2,0.0,0,20.02
+P3,paráfrase,vetorial,3,datastructures-018 datastructures-019,datastructures-019 datastructures-017 datastructures-011,S N N,0.1059 0.1168 0.1198,0.5,1,6.05
+P3,paráfrase,vetorial,5,datastructures-018 datastructures-019,datastructures-019 datastructures-017 datastructures-011 datastructures-020 datastructures-018,S N N N S,0.1059 0.1168 0.1198 0.1248 0.1344,1.0,1,5.72
+P4,paráfrase,lexical,3,modules-007,modules-007 errors-021 inputoutput-018,S N N,7 4 4,1.0,1,19.41
+P4,paráfrase,lexical,5,modules-007,modules-007 errors-021 inputoutput-018 modules-004 modules-008,S N N N N,7 4 4 4 4,1.0,1,19.44
+P4,paráfrase,vetorial,3,modules-007,modules-027 errors-029 controlflow-001,N N N,0.1273 0.1335 0.1359,0.0,0,8.31
+P4,paráfrase,vetorial,5,modules-007,modules-027 errors-029 controlflow-001 modules-007 modules-029,N N N S N,0.1273 0.1335 0.1359 0.1364 0.1384,1.0,4,7.98
+C1,contexto,lexical,3,controlflow-028,controlflow-028 controlflow-043 controlflow-052,S N N,6 4 4,1.0,1,19.41
+C1,contexto,lexical,5,controlflow-028,controlflow-028 controlflow-043 controlflow-052 datastructures-020 controlflow-015,S N N N N,6 4 4 4 3,1.0,1,19.57
+C1,contexto,vetorial,3,controlflow-028,controlflow-015 datastructures-002 controlflow-043,N N N,0.1261 0.1284 0.1324,0.0,0,8.1
+C1,contexto,vetorial,5,controlflow-028,controlflow-015 datastructures-002 controlflow-043 datastructures-019 introduction-018,N N N N N,0.1261 0.1284 0.1324 0.1359 0.1371,0.0,0,7.64
+C2,contexto,lexical,3,controlflow-009 controlflow-010,controlflow-011 controlflow-009 controlflow-010,N S S,5 4 4,1.0,2,19.39
+C2,contexto,lexical,5,controlflow-009 controlflow-010,controlflow-011 controlflow-009 controlflow-010 controlflow-006 controlflow-008,N S S N N,5 4 4 3 3,1.0,2,19.45
+C2,contexto,vetorial,3,controlflow-009 controlflow-010,controlflow-009 controlflow-011 controlflow-010,S N S,0.0862 0.0999 0.1195,1.0,1,8.91
+C2,contexto,vetorial,5,controlflow-009 controlflow-010,controlflow-009 controlflow-011 controlflow-010 controlflow-008 introduction-024,S N S N N,0.0862 0.0999 0.1195 0.1350 0.1482,1.0,1,7.88
+F1,fora,lexical,3,,modules-027,N,1,,,19.35
+F1,fora,lexical,5,,modules-027,N,1,,,15.36
+F1,fora,vetorial,3,,modules-025 modules-026 modules-011,N N N,0.1697 0.1707 0.1739,,,4.87
+F1,fora,vetorial,5,,modules-025 modules-026 modules-011 inputoutput-003 classes-038,N N N N N,0.1697 0.1707 0.1739 0.1747 0.1752,,,4.63
+F2,fora,lexical,3,,classes-001 classes-018 classes-036,N N N,1 1 1,,,15.89
+F2,fora,lexical,5,,classes-001 classes-018 classes-036 classes-037 classes-044,N N N N N,1 1 1 1 1,,,15.87
+F2,fora,vetorial,3,,inputoutput-027 classes-028 classes-027,N N N,0.1653 0.1663 0.1667,,,5.02
+F2,fora,vetorial,5,,inputoutput-027 classes-028 classes-027 controlflow-017 controlflow-055,N N N N N,0.1653 0.1663 0.1667 0.1682 0.1721,,,4.87

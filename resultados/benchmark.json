@@ -1,0 +1,320 @@
+{
+ "exata_sem_indice": {
+  "mediana_ms": 0.5075629999851117,
+  "usou_hnsw": false,
+  "plano": "Limit  (cost=41.42..41.44 rows=5 width=815) (actual time=0.407..0.407 rows=5 loops=1)\n  Buffers: shared hit=526\n  ->  Sort  (cost=41.42..42.06 rows=255 width=815) (actual time=0.406..0.406 rows=5 loops=1)\n        Sort Key: ((embedding <=> '[...384 valores...]'::vector))\n        Sort Method: top-N heapsort  Memory: 35kB\n        Buffers: shared hit=526\n        ->  Seq Scan on chunks  (cost=0.00..37.19 rows=255 width=815) (actual time=0.008..0.345 rows=255 loops=1)\n              Buffers: shared hit=526\nPlanning Time: 0.024 ms\nExecution Time: 0.416 ms",
+  "top5": {
+   "D1": [
+    "controlflow-007",
+    "controlflow-005",
+    "controlflow-006",
+    "controlflow-045",
+    "controlflow-042"
+   ],
+   "D2": [
+    "errors-018",
+    "errors-017",
+    "errors-019",
+    "errors-005",
+    "errors-020"
+   ],
+   "D3": [
+    "datastructures-009",
+    "datastructures-013",
+    "datastructures-014",
+    "datastructures-010",
+    "datastructures-024"
+   ],
+   "D4": [
+    "classes-011",
+    "controlflow-021",
+    "classes-013",
+    "classes-012",
+    "datastructures-016"
+   ],
+   "P1": [
+    "errors-025",
+    "modules-021",
+    "errors-011",
+    "modules-001",
+    "errors-010"
+   ],
+   "P2": [
+    "inputoutput-017",
+    "inputoutput-016",
+    "inputoutput-019",
+    "errors-021",
+    "inputoutput-018"
+   ],
+   "P3": [
+    "datastructures-019",
+    "datastructures-017",
+    "datastructures-011",
+    "datastructures-020",
+    "datastructures-018"
+   ],
+   "P4": [
+    "modules-027",
+    "errors-029",
+    "controlflow-001",
+    "modules-007",
+    "modules-029"
+   ],
+   "C1": [
+    "controlflow-015",
+    "datastructures-002",
+    "controlflow-043",
+    "datastructures-019",
+    "introduction-018"
+   ],
+   "C2": [
+    "controlflow-009",
+    "controlflow-011",
+    "controlflow-010",
+    "controlflow-008",
+    "introduction-024"
+   ],
+   "F1": [
+    "modules-025",
+    "modules-026",
+    "modules-011",
+    "inputoutput-003",
+    "classes-038"
+   ],
+   "F2": [
+    "inputoutput-027",
+    "classes-028",
+    "classes-027",
+    "controlflow-017",
+    "controlflow-055"
+   ]
+  },
+  "sobreposicao": {
+   "D1": 1.0,
+   "D2": 1.0,
+   "D3": 1.0,
+   "D4": 1.0,
+   "P1": 1.0,
+   "P2": 1.0,
+   "P3": 1.0,
+   "P4": 1.0,
+   "C1": 1.0,
+   "C2": 1.0,
+   "F1": 1.0,
+   "F2": 1.0
+  },
+  "sobreposicao_media": 1.0
+ },
+ "com_indice_padrao": {
+  "mediana_ms": 0.5479339999965305,
+  "usou_hnsw": false,
+  "plano": "Limit  (cost=41.42..41.44 rows=5 width=815) (actual time=0.371..0.372 rows=5 loops=1)\n  Buffers: shared hit=526\n  ->  Sort  (cost=41.42..42.06 rows=255 width=815) (actual time=0.371..0.371 rows=5 loops=1)\n        Sort Key: ((embedding <=> '[...384 valores...]'::vector))\n        Sort Method: top-N heapsort  Memory: 35kB\n        Buffers: shared hit=526\n        ->  Seq Scan on chunks  (cost=0.00..37.19 rows=255 width=815) (actual time=0.007..0.309 rows=255 loops=1)\n              Buffers: shared hit=526\nPlanning:\n  Buffers: shared hit=1\nPlanning Time: 0.026 ms\nExecution Time: 0.381 ms",
+  "top5": {
+   "D1": [
+    "controlflow-007",
+    "controlflow-005",
+    "controlflow-006",
+    "controlflow-045",
+    "controlflow-042"
+   ],
+   "D2": [
+    "errors-018",
+    "errors-017",
+    "errors-019",
+    "errors-005",
+    "errors-020"
+   ],
+   "D3": [
+    "datastructures-009",
+    "datastructures-013",
+    "datastructures-014",
+    "datastructures-010",
+    "datastructures-024"
+   ],
+   "D4": [
+    "classes-011",
+    "controlflow-021",
+    "classes-013",
+    "classes-012",
+    "datastructures-016"
+   ],
+   "P1": [
+    "errors-025",
+    "modules-021",
+    "errors-011",
+    "modules-001",
+    "errors-010"
+   ],
+   "P2": [
+    "inputoutput-017",
+    "inputoutput-016",
+    "inputoutput-019",
+    "errors-021",
+    "inputoutput-018"
+   ],
+   "P3": [
+    "datastructures-019",
+    "datastructures-017",
+    "datastructures-011",
+    "datastructures-020",
+    "datastructures-018"
+   ],
+   "P4": [
+    "modules-027",
+    "errors-029",
+    "controlflow-001",
+    "modules-007",
+    "modules-029"
+   ],
+   "C1": [
+    "controlflow-015",
+    "datastructures-002",
+    "controlflow-043",
+    "datastructures-019",
+    "introduction-018"
+   ],
+   "C2": [
+    "controlflow-009",
+    "controlflow-011",
+    "controlflow-010",
+    "controlflow-008",
+    "introduction-024"
+   ],
+   "F1": [
+    "modules-025",
+    "modules-026",
+    "modules-011",
+    "inputoutput-003",
+    "classes-038"
+   ],
+   "F2": [
+    "inputoutput-027",
+    "classes-028",
+    "classes-027",
+    "controlflow-017",
+    "controlflow-055"
+   ]
+  },
+  "sobreposicao": {
+   "D1": 1.0,
+   "D2": 1.0,
+   "D3": 1.0,
+   "D4": 1.0,
+   "P1": 1.0,
+   "P2": 1.0,
+   "P3": 1.0,
+   "P4": 1.0,
+   "C1": 1.0,
+   "C2": 1.0,
+   "F1": 1.0,
+   "F2": 1.0
+  },
+  "sobreposicao_media": 1.0
+ },
+ "com_indice_forcado": {
+  "mediana_ms": 0.2572100000008959,
+  "usou_hnsw": true,
+  "plano": "Limit  (cost=52.36..55.09 rows=5 width=815) (actual time=0.098..0.106 rows=5 loops=1)\n  Buffers: shared hit=284\n  ->  Index Scan using chunks_hnsw on chunks  (cost=52.36..191.55 rows=255 width=815) (actual time=0.098..0.105 rows=5 loops=1)\n        Order By: (embedding <=> '[...384 valores...]'::vector)\n        Buffers: shared hit=284\nPlanning:\n  Buffers: shared hit=1\nPlanning Time: 0.018 ms\nExecution Time: 0.113 ms",
+  "top5": {
+   "D1": [
+    "controlflow-007",
+    "controlflow-005",
+    "controlflow-006",
+    "controlflow-045",
+    "controlflow-042"
+   ],
+   "D2": [
+    "errors-018",
+    "errors-017",
+    "errors-019",
+    "errors-005",
+    "errors-020"
+   ],
+   "D3": [
+    "datastructures-009",
+    "datastructures-013",
+    "datastructures-014",
+    "datastructures-010",
+    "datastructures-024"
+   ],
+   "D4": [
+    "classes-011",
+    "controlflow-021",
+    "classes-013",
+    "classes-012",
+    "datastructures-016"
+   ],
+   "P1": [
+    "errors-025",
+    "modules-021",
+    "errors-011",
+    "modules-001",
+    "errors-010"
+   ],
+   "P2": [
+    "inputoutput-017",
+    "inputoutput-016",
+    "inputoutput-019",
+    "errors-021",
+    "inputoutput-018"
+   ],
+   "P3": [
+    "datastructures-019",
+    "datastructures-017",
+    "datastructures-011",
+    "datastructures-020",
+    "datastructures-018"
+   ],
+   "P4": [
+    "modules-027",
+    "errors-029",
+    "controlflow-001",
+    "modules-007",
+    "modules-029"
+   ],
+   "C1": [
+    "controlflow-015",
+    "datastructures-002",
+    "controlflow-043",
+    "datastructures-019",
+    "introduction-018"
+   ],
+   "C2": [
+    "controlflow-009",
+    "controlflow-011",
+    "controlflow-010",
+    "controlflow-008",
+    "introduction-024"
+   ],
+   "F1": [
+    "modules-025",
+    "modules-026",
+    "modules-011",
+    "inputoutput-003",
+    "classes-038"
+   ],
+   "F2": [
+    "inputoutput-027",
+    "classes-028",
+    "classes-027",
+    "controlflow-017",
+    "controlflow-055"
+   ]
+  },
+  "sobreposicao": {
+   "D1": 1.0,
+   "D2": 1.0,
+   "D3": 1.0,
+   "D4": 1.0,
+   "P1": 1.0,
+   "P2": 1.0,
+   "P3": 1.0,
+   "P4": 1.0,
+   "C1": 1.0,
+   "C2": 1.0,
+   "F1": 1.0,
+   "F2": 1.0
+  },
+  "sobreposicao_media": 1.0
+ }
+}

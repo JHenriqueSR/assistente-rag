@@ -1,0 +1,30 @@
+[
+ {
+  "metodo": "lexical",
+  "k": 3,
+  "recall_medio": 0.5333,
+  "mrr": 0.5666666666666667,
+  "latencia_mediana_ms": 19.39
+ },
+ {
+  "metodo": "lexical",
+  "k": 5,
+  "recall_medio": 0.6167,
+  "mrr": 0.5666666666666667,
+  "latencia_mediana_ms": 19.43
+ },
+ {
+  "metodo": "vetorial",
+  "k": 3,
+  "recall_medio": 0.4083,
+  "mrr": 0.5,
+  "latencia_mediana_ms": 6.285
+ },
+ {
+  "metodo": "vetorial",
+  "k": 5,
+  "recall_medio": 0.7667,
+  "mrr": 0.55,
+  "latencia_mediana_ms": 5.869999999999999
+ }
+]

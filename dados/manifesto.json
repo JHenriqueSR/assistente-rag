@@ -1,0 +1,29 @@
+{
+  "coletado_em": "2026-12-28",
+  "versao": "3.12",
+  "paginas": [
+    "https://docs.python.org/pt-br/3.12/tutorial/introduction.html",
+    "https://docs.python.org/pt-br/3.12/tutorial/controlflow.html",
+    "https://docs.python.org/pt-br/3.12/tutorial/datastructures.html",
+    "https://docs.python.org/pt-br/3.12/tutorial/modules.html",
+    "https://docs.python.org/pt-br/3.12/tutorial/inputoutput.html",
+    "https://docs.python.org/pt-br/3.12/tutorial/errors.html",
+    "https://docs.python.org/pt-br/3.12/tutorial/classes.html"
+  ],
+  "fontes": {
+    "cpython": {
+      "repositorio": "https://github.com/python/cpython",
+      "commit": "096a7a6a5d7683234934428ed877ef5c360c3fa1",
+      "pasta": "Doc/tutorial"
+    },
+    "traducao": {
+      "repositorio": "https://github.com/python/python-docs-pt-br",
+      "commit": "12b76df52e6f106e8d58fce89aa18795559c2274",
+      "pasta": "tutorial"
+    }
+  },
+  "licenca": {
+    "url": "https://docs.python.org/pt-br/3.12/license.html",
+    "resumo": "Documentação sob a Python Software Foundation License Version 2; exemplos de código também sob a Zero-Clause BSD (0BSD)."
+  }
+}

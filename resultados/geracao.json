@@ -1,0 +1,75 @@
+{
+ "llm": "qwen3:4b via Ollama, temperatura 0, executado no computador de um integrante (prompts vetoriais, top-5)",
+ "respostas": [
+  {
+   "id": "P2",
+   "resposta": "Usando a palavra-chave 'with' ao abrir o arquivo, que garante que o arquivo seja fechado automaticamente após o bloco de código. [inputoutput-019]",
+   "afirmacoes": [
+    [
+     "with fecha o arquivo automaticamente",
+     "sustentada",
+     "inputoutput-019 cita o fechamento por with e mostra f.closed igual a True"
+    ]
+   ]
+  },
+  {
+   "id": "P3",
+   "resposta": "Listas são mutáveis e seus elementos geralmente são homogêneos, acessados iterando sobre a lista. Tuplas são imutáveis e usualmente contêm uma sequência heterogênea de elementos, acessados via desempacotamento ou índice. [datastructures-019]",
+   "afirmacoes": [
+    [
+     "listas mutáveis, homogêneas, percorridas por iteração",
+     "sustentada",
+     "datastructures-019"
+    ],
+    [
+     "tuplas imutáveis, heterogêneas, acessadas por desempacotamento ou índice",
+     "sustentada",
+     "datastructures-019"
+    ]
+   ]
+  },
+  {
+   "id": "C1",
+   "resposta": "Porque a atribuição simples em Python não copia dados, então quando uma lista é usada como valor padrão de um parâmetro, todas as chamadas da função compartilham a mesma lista, e qualquer alteração (como adicionar itens) é feita na mesma lista, acumulando itens entre as chamadas. [introduction-018]",
+   "afirmacoes": [
+    [
+     "atribuição simples não copia dados",
+     "sustentada",
+     "introduction-018"
+    ],
+    [
+     "todas as chamadas compartilham a mesma lista do valor padrão",
+     "extrapolada",
+     "o trecho citado não fala de funções nem de valor padrão; a explicação está em controlflow-028, não recuperado"
+    ],
+    [
+     "o modelo deveria ter declarado evidência insuficiente",
+     "falha na recusa",
+     "regra 3 do prompt não foi seguida"
+    ]
+   ]
+  },
+  {
+   "id": "F1",
+   "resposta": "Evidência insuficiente nos documentos consultados.",
+   "afirmacoes": [
+    [
+     "recusa: o corpus não trata de PostgreSQL",
+     "sustentada",
+     "nenhum trecho recuperado cita replicação"
+    ]
+   ]
+  },
+  {
+   "id": "F2",
+   "resposta": "Evidência insuficiente nos documentos consultados.",
+   "afirmacoes": [
+    [
+     "recusa: o corpus não trata de Django nem JWT",
+     "sustentada",
+     "nenhum trecho recuperado cita Django ou JWT"
+    ]
+   ]
+  }
+ ]
+}

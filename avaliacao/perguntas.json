@@ -1,0 +1,117 @@
+[
+ {
+  "id": "D1",
+  "categoria": "direta",
+  "pergunta": "O que faz a função range()?",
+  "relevantes": [
+   "controlflow-005",
+   "controlflow-006"
+  ],
+  "justificativa": "Definem range() (progressões aritméticas, parada excluída, objeto iterável)."
+ },
+ {
+  "id": "D2",
+  "categoria": "direta",
+  "pergunta": "Como funciona a cláusula finally em uma instrução try?",
+  "relevantes": [
+   "errors-017",
+   "errors-018",
+   "errors-019",
+   "errors-020"
+  ],
+  "justificativa": "Partes da seção 8.7 que explicam quando finally é executada."
+ },
+ {
+  "id": "D3",
+  "categoria": "direta",
+  "pergunta": "O que é uma compreensão de lista (list comprehension)?",
+  "relevantes": [
+   "datastructures-009",
+   "datastructures-010"
+  ],
+  "justificativa": "Definição e sintaxe em 5.1.3."
+ },
+ {
+  "id": "D4",
+  "categoria": "direta",
+  "pergunta": "Para que serve a instrução nonlocal?",
+  "relevantes": [
+   "classes-009",
+   "classes-012",
+   "controlflow-021"
+  ],
+  "justificativa": "Explicam ou demonstram a alteração de variável de escopo externo."
+ },
+ {
+  "id": "P1",
+  "categoria": "paráfrase",
+  "pergunta": "Como impedir que um erro encerre meu programa?",
+  "relevantes": [
+   "errors-005",
+   "errors-006"
+  ],
+  "justificativa": "Explicam try/except e o que ocorre com exceção não tratada."
+ },
+ {
+  "id": "P2",
+  "categoria": "paráfrase",
+  "pergunta": "Como abrir um arquivo sem precisar fechá-lo manualmente?",
+  "relevantes": [
+   "inputoutput-018",
+   "errors-021"
+  ],
+  "justificativa": "Uso de with ao abrir arquivos."
+ },
+ {
+  "id": "P3",
+  "categoria": "paráfrase",
+  "pergunta": "Qual a diferença entre uma lista e uma tupla?",
+  "relevantes": [
+   "datastructures-018",
+   "datastructures-019"
+  ],
+  "justificativa": "Imutabilidade da tupla e comparação direta com listas."
+ },
+ {
+  "id": "P4",
+  "categoria": "paráfrase",
+  "pergunta": "Como fazer um trecho rodar só quando o arquivo é executado direto, e não quando é importado?",
+  "relevantes": [
+   "modules-007"
+  ],
+  "justificativa": "Explica if __name__ == \"__main__\"."
+ },
+ {
+  "id": "C1",
+  "categoria": "contexto",
+  "pergunta": "Por que uma lista usada como valor padrão de um parâmetro acumula itens entre as chamadas?",
+  "relevantes": [
+   "controlflow-028"
+  ],
+  "justificativa": "Valor padrão é avaliado uma única vez."
+ },
+ {
+  "id": "C2",
+  "categoria": "contexto",
+  "pergunta": "O que acontece com o else de um laço for quando o laço é interrompido por break?",
+  "relevantes": [
+   "controlflow-009",
+   "controlflow-010"
+  ],
+  "justificativa": "Seção 4.5: else não é executado após break."
+ },
+ {
+  "id": "F1",
+  "categoria": "fora",
+  "pergunta": "Como configurar replicação física no PostgreSQL?",
+  "relevantes": [],
+  "justificativa": "Assunto ausente do tutorial de Python."
+ },
+ {
+  "id": "F2",
+  "categoria": "fora",
+  "pergunta": "Como criar autenticação JWT em uma API com Django?",
+  "relevantes": [],
+  "justificativa": "Django e JWT não aparecem no corpus."
+ }
+]

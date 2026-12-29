@@ -1,0 +1,14 @@
+P2
+Usando a palavra-chave 'with' ao abrir o arquivo, que garante que o arquivo seja fechado automaticamente após o bloco de código. [inputoutput-019]
+
+P3
+Listas são mutáveis e seus elementos geralmente são homogêneos, acessados iterando sobre a lista. Tuplas são imutáveis e usualmente contêm uma sequência heterogênea de elementos, acessados via desempacotamento ou índice. [datastructures-019]
+
+C1
+Porque a atribuição simples em Python não copia dados, então quando uma lista é usada como valor padrão de um parâmetro, todas as chamadas da função compartilham a mesma lista, e qualquer alteração (como adicionar itens) é feita na mesma lista, acumulando itens entre as chamadas. [introduction-018]
+
+F1
+Evidência insuficiente nos documentos consultados.
+
+F2
+Evidência insuficiente nos documentos consultados.
